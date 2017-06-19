@@ -1,0 +1,16 @@
+# Navigating the Filesystem
+
+## Listing the content of the current folder
+
+    ls
+List every non hidden file and folders in the current folder. The text colors are referring to the type of the content:
+* Blue: Directory
+* Red:  Archive
+* Green: Executable
+* For more information on the rest of the colors check the manual (man dir_colors)
+
+
+      ls -a 
+
+
+Lists every file and directory in the current working directory (hidden files starting with . will be shown too)

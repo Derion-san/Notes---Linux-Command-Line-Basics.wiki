@@ -30,3 +30,17 @@ Moves the file to a new directory
 
 `cp whatToCopy /where/to/copy/it`
 Copies the file to a new directory
+
+## Making and deleting directories
+
+`mkdir newFolder`
+Makes a folder relative to the current working directory
+
+`mkdir /path/to/NewFolder`
+Makes a folder with specific path
+
+`rmdir folderToDelete`
+Removes empty directories
+
+`rmdir -f folderToDelete`
+Removes the folder and its content

@@ -1,5 +1,13 @@
 # Navigating the Filesystem
 
+## Navigating
+
+`cd`
+Returns the working directory to the home directory
+
+`cd /path/to/file`
+Sets the working directory to the directory: /path/to/file
+
 ## Listing the content of the current folder
 
     ls

@@ -1,7 +1,11 @@
 `date`
+
 Returns the current date
+
 `hostname`
+
 Returns the hostname of the current OS
+
 `uname`
 
 ---

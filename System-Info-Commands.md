@@ -6,6 +6,9 @@ Returns the hostname of the current OS
 
 `uname`
 
+`uptime`
+Returns the time since the last boot
+
 ---
 
 `bash --version`

@@ -8,6 +8,9 @@ Returns the working directory to the home directory
 `cd /path/to/file`
 Sets the working directory to the directory: /path/to/file
 
+`cd..`
+Sets the working directory to one level higher in the folder structure if any
+
 ## Listing the content of the current folder
 
     ls

@@ -23,7 +23,7 @@ List every non hidden file and folders in the current folder. The text colors ar
 `ls -a` 
 Lists every file and directory in the current working directory (hidden files starting with . will be shown too)
 
-##Moving and copying files and folders
+## Moving and copying files and folders
 
 `mv whatToMove /where/to/move/it`
 Moves the file to a new directory

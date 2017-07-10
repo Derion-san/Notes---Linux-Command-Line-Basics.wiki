@@ -20,8 +20,13 @@ List every non hidden file and folders in the current folder. The text colors ar
 * Green: Executable
 * For more information on the rest of the colors check the manual (man dir_colors)
 
-
-      ls -a 
-
-
+`ls -a` 
 Lists every file and directory in the current working directory (hidden files starting with . will be shown too)
+
+##Moving and copying files and folders
+
+`mv whatToMove /where/to/move/it`
+Moves the file to a new directory
+
+`cp whatToCopy /where/to/copy/it`
+Copies the file to a new directory
